@@ -1,1 +1,126 @@
-/* product.css – CSS riêng: Người 3 – chi tiết sản phẩm */
+/* =====================================================================
+ * product.css – TRANG CHI TIẾT SẢN PHẨM (Người 3)
+ * ===================================================================== */
+
+.detail-top {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);  /* ảnh | thông tin */
+  gap: 32px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Ảnh ---------- */
+.gallery-main {
+  aspect-ratio: 1 / 1;
+  background: #f7f5fc;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.gallery-main img { width: 100%; height: 100%; object-fit: contain; }
+
+.gallery-thumbs { display: flex; gap: 10px; margin-top: 12px; }
+.thumb {
+  width: 76px;
+  height: 76px;
+  padding: 0;
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f7f5fc;
+  cursor: pointer;
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.thumb:hover { border-color: #b48cff; }
+.thumb.active { border-color: var(--color-primary); }
+
+/* ---------- Thông tin, giá ---------- */
+.detail-name { font-size: 26px; margin-bottom: 8px; }
+.detail-meta { color: var(--color-muted); font-size: 14px; margin: 0 0 16px; }
+.detail-meta a { color: var(--color-primary); font-weight: 600; }
+.detail-meta .dot { margin: 0 8px; }
+
+.detail-price {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #fbf8ff;
+  border: 1px dashed #d9c8ff;
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.detail-price .price-new { font-size: 30px; }
+.detail-price .price-old { font-size: 17px; }
+.badge-percent {
+  background: var(--color-accent);
+  color: #fff;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.price-save { color: var(--color-success); font-weight: 600; margin: 8px 0 0; font-size: 14px; }
+
+.stock { margin: 16px 0 8px; font-size: 15px; }
+.stock-in { color: var(--color-success); }
+.stock-out { color: var(--color-danger); font-weight: 700; }
+.in-cart-note { margin: 0 0 8px; font-size: 14px; color: var(--color-primary-dark); }
+
+/* ---------- Ô số lượng + nút thêm vào giỏ ---------- */
+.buy-row { display: flex; gap: 12px; align-items: stretch; flex-wrap: wrap; }
+.qty-box {
+  display: inline-flex;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+}
+.qty-btn {
+  width: 42px;
+  border: 0;
+  background: var(--color-bg);
+  font-size: 20px;
+  cursor: pointer;
+}
+.qty-btn:hover { background: #e6dcff; }
+.qty-input {
+  width: 56px;
+  border: 0;
+  text-align: center;
+  font: inherit;
+  font-weight: 700;
+  -moz-appearance: textfield;
+}
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; } /* ẩn mũi tên mặc định */
+.add-cart-btn { flex: 1; min-width: 180px; padding: 12px 20px; font-size: 16px; }
+
+.detail-policy { margin: 20px 0 0; padding-left: 20px; color: var(--color-muted); font-size: 14px; }
+.detail-policy li { margin-bottom: 4px; }
+
+/* ---------- Mô tả, thông số ---------- */
+.detail-bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+.detail-heading { font-size: 19px; }
+.detail-desc { margin: 0; line-height: 1.7; }
+
+.spec-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.spec-table th, .spec-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+.spec-table th { width: 40%; background: #faf8fe; font-weight: 600; color: var(--color-muted); }
+.spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: 0; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .detail-bottom { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .detail-top { grid-template-columns: 1fr; gap: 20px; padding: 14px; }
+  .detail-name { font-size: 21px; }
+  .detail-price .price-new { font-size: 24px; }
+  .thumb { width: 64px; height: 64px; }
+  .related .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

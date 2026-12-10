@@ -15,8 +15,12 @@
   <header id="site-header" class="site-header"></header>
 
   <!-- Chi tiết sản phẩm: Người 3 phụ trách -->
-  <main class="container page" id="page-content">
-    <div class="empty-state"><h2>Chi tiết sản phẩm</h2><p>Trang đang được xây dựng.</p></div>
+  <main class="container page">
+    <nav class="breadcrumb" id="breadcrumb" aria-label="Đường dẫn">
+      <a href="index.html">Trang chủ</a><span>Sản phẩm</span>
+    </nav>
+    <!-- Toàn bộ nội dung do js/product.js vẽ theo ?id= trên URL -->
+    <div id="product-detail"><div class="loading">Đang tải sản phẩm...</div></div>
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>

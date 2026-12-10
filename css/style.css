@@ -182,6 +182,7 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 }
 .header-logout:hover { border-color: var(--color-accent); color: var(--color-accent); }
 
+.cart-link { gap: 12px; }
 .cart-icon { position: relative; display: flex; }
 .cart-badge {
   position: absolute;
