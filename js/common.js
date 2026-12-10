@@ -474,6 +474,9 @@ function productCardHTML(product) {
 
 // Chạy ngay khi HTML tải xong, TRƯỚC code của từng trang
 // (các file defer chạy theo thứ tự, nên sự kiện này đăng ký trước).
+// Mở web ở 2 tab: tab kia đổi giỏ hàng thì tab này cập nhật số trên biểu tượng giỏ
+window.addEventListener('storage', updateCartBadge);
+
 document.addEventListener('DOMContentLoaded', () => {
   ensureSampleUsers();
   renderHeader();

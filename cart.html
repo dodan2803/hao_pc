@@ -15,8 +15,14 @@
   <header id="site-header" class="site-header"></header>
 
   <!-- Giỏ hàng: Người 5 phụ trách -->
-  <main class="container page" id="page-content">
-    <div class="empty-state"><h2>Giỏ hàng</h2><p>Trang đang được xây dựng.</p></div>
+  <main class="container page">
+    <nav class="breadcrumb" aria-label="Đường dẫn">
+      <a href="index.html">Trang chủ</a><span>Giỏ hàng</span>
+    </nav>
+    <h1 class="cart-title">Giỏ hàng <span id="cart-count-text"></span></h1>
+
+    <!-- Nội dung do js/cart.js vẽ: danh sách + khung tổng tiền, hoặc giỏ trống -->
+    <div id="cart-content"><div class="loading">Đang tải giỏ hàng...</div></div>
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>
