@@ -1,0 +1,42 @@
+[
+ {
+  "id": 1,
+  "name": "Laptop",
+  "slug": "laptop"
+ },
+ {
+  "id": 2,
+  "name": "PC",
+  "slug": "pc"
+ },
+ {
+  "id": 3,
+  "name": "Màn hình",
+  "slug": "man-hinh"
+ },
+ {
+  "id": 4,
+  "name": "CPU",
+  "slug": "cpu"
+ },
+ {
+  "id": 5,
+  "name": "VGA",
+  "slug": "vga"
+ },
+ {
+  "id": 6,
+  "name": "RAM",
+  "slug": "ram"
+ },
+ {
+  "id": 7,
+  "name": "SSD",
+  "slug": "ssd"
+ },
+ {
+  "id": 8,
+  "name": "Bàn phím - Chuột",
+  "slug": "ban-phim-chuot"
+ }
+]

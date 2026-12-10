@@ -1,0 +1,1578 @@
+[
+ {
+  "id": 1,
+  "name": "Laptop ASUS TUF Gaming F15 FX507ZC4",
+  "categoryId": 1,
+  "brandId": 1,
+  "price": 21990000,
+  "salePrice": 19490000,
+  "stock": 15,
+  "description": "Laptop ASUS TUF Gaming F15 FX507ZC4 phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-asus-tuf-gaming-f15-fx507zc4-1.svg",
+  "images": [
+   "images/products/laptop-asus-tuf-gaming-f15-fx507zc4-1.svg",
+   "images/products/laptop-asus-tuf-gaming-f15-fx507zc4-2.svg",
+   "images/products/laptop-asus-tuf-gaming-f15-fx507zc4-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-12500H"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR4 3200MHz"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 3050 4GB"
+   },
+   {
+    "name": "Màn hình",
+    "value": "15.6 inch FHD 144Hz"
+   },
+   {
+    "name": "Pin",
+    "value": "56Wh"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "2.2 kg"
+   },
+   {
+    "name": "Hệ điều hành",
+    "value": "Windows 11 Home"
+   }
+  ],
+  "createdAt": "2026-09-12T09:00:00"
+ },
+ {
+  "id": 2,
+  "name": "Laptop ASUS Vivobook 15 OLED A1505VA",
+  "categoryId": 1,
+  "brandId": 1,
+  "price": 17490000,
+  "salePrice": 15990000,
+  "stock": 20,
+  "description": "Laptop ASUS Vivobook 15 OLED A1505VA phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-asus-vivobook-15-oled-a1505va-1.svg",
+  "images": [
+   "images/products/laptop-asus-vivobook-15-oled-a1505va-1.svg",
+   "images/products/laptop-asus-vivobook-15-oled-a1505va-2.svg",
+   "images/products/laptop-asus-vivobook-15-oled-a1505va-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-13500H"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR4"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "Intel Iris Xe"
+   },
+   {
+    "name": "Màn hình",
+    "value": "15.6 inch OLED FHD"
+   },
+   {
+    "name": "Pin",
+    "value": "50Wh"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "1.7 kg"
+   },
+   {
+    "name": "Hệ điều hành",
+    "value": "Windows 11 Home"
+   }
+  ],
+  "createdAt": "2026-10-03T09:00:00"
+ },
+ {
+  "id": 3,
+  "name": "Laptop ASUS Zenbook 14 OLED UX3405MA",
+  "categoryId": 1,
+  "brandId": 1,
+  "price": 25990000,
+  "salePrice": 24490000,
+  "stock": 8,
+  "description": "Laptop ASUS Zenbook 14 OLED UX3405MA phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-asus-zenbook-14-oled-ux3405ma-1.svg",
+  "images": [
+   "images/products/laptop-asus-zenbook-14-oled-ux3405ma-1.svg",
+   "images/products/laptop-asus-zenbook-14-oled-ux3405ma-2.svg",
+   "images/products/laptop-asus-zenbook-14-oled-ux3405ma-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core Ultra 5 125H"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB LPDDR5X"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "Intel Arc Graphics"
+   },
+   {
+    "name": "Màn hình",
+    "value": "14 inch OLED 3K 120Hz"
+   },
+   {
+    "name": "Pin",
+    "value": "75Wh"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "1.2 kg"
+   },
+   {
+    "name": "Hệ điều hành",
+    "value": "Windows 11 Home"
+   }
+  ],
+  "createdAt": "2026-11-02T09:00:00"
+ },
+ {
+  "id": 4,
+  "name": "Laptop ASUS ROG Strix G16 G614JU",
+  "categoryId": 1,
+  "brandId": 1,
+  "price": 38990000,
+  "salePrice": null,
+  "stock": 5,
+  "description": "Laptop ASUS ROG Strix G16 G614JU phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-asus-rog-strix-g16-g614ju-1.svg",
+  "images": [
+   "images/products/laptop-asus-rog-strix-g16-g614ju-1.svg",
+   "images/products/laptop-asus-rog-strix-g16-g614ju-2.svg",
+   "images/products/laptop-asus-rog-strix-g16-g614ju-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i7-13650HX"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR5 4800MHz"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 4050 6GB"
+   },
+   {
+    "name": "Màn hình",
+    "value": "16 inch FHD+ 165Hz"
+   },
+   {
+    "name": "Pin",
+    "value": "90Wh"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "2.5 kg"
+   },
+   {
+    "name": "Hệ điều hành",
+    "value": "Windows 11 Home"
+   }
+  ],
+  "createdAt": "2026-08-20T09:00:00"
+ },
+ {
+  "id": 5,
+  "name": "Laptop ASUS Vivobook Go 15 E1504FA",
+  "categoryId": 1,
+  "brandId": 1,
+  "price": 11990000,
+  "salePrice": 10990000,
+  "stock": 25,
+  "description": "Laptop ASUS Vivobook Go 15 E1504FA phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-asus-vivobook-go-15-e1504fa-1.svg",
+  "images": [
+   "images/products/laptop-asus-vivobook-go-15-e1504fa-1.svg",
+   "images/products/laptop-asus-vivobook-go-15-e1504fa-2.svg",
+   "images/products/laptop-asus-vivobook-go-15-e1504fa-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "AMD Ryzen 5 7520U"
+   },
+   {
+    "name": "RAM",
+    "value": "8GB LPDDR5"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "AMD Radeon 610M"
+   },
+   {
+    "name": "Màn hình",
+    "value": "15.6 inch FHD"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "1.6 kg"
+   }
+  ],
+  "createdAt": "2026-07-15T09:00:00"
+ },
+ {
+  "id": 6,
+  "name": "Laptop Acer Nitro V 15 ANV15-51",
+  "categoryId": 1,
+  "brandId": 3,
+  "price": 22990000,
+  "salePrice": 20990000,
+  "stock": 12,
+  "description": "Laptop Acer Nitro V 15 ANV15-51 phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-acer-nitro-v-15-anv15-51-1.svg",
+  "images": [
+   "images/products/laptop-acer-nitro-v-15-anv15-51-1.svg",
+   "images/products/laptop-acer-nitro-v-15-anv15-51-2.svg",
+   "images/products/laptop-acer-nitro-v-15-anv15-51-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-13420H"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR5"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 4050 6GB"
+   },
+   {
+    "name": "Màn hình",
+    "value": "15.6 inch FHD 144Hz"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "2.1 kg"
+   },
+   {
+    "name": "Hệ điều hành",
+    "value": "Windows 11 Home"
+   }
+  ],
+  "createdAt": "2026-10-18T09:00:00"
+ },
+ {
+  "id": 8,
+  "name": "Laptop Lenovo LOQ 15IAX9",
+  "categoryId": 1,
+  "brandId": 4,
+  "price": 24490000,
+  "salePrice": 22990000,
+  "stock": 10,
+  "description": "Laptop Lenovo LOQ 15IAX9 phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-lenovo-loq-15iax9-1.svg",
+  "images": [
+   "images/products/laptop-lenovo-loq-15iax9-1.svg",
+   "images/products/laptop-lenovo-loq-15iax9-2.svg",
+   "images/products/laptop-lenovo-loq-15iax9-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-12450HX"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR5"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 4050 6GB"
+   },
+   {
+    "name": "Màn hình",
+    "value": "15.6 inch FHD 144Hz"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "2.4 kg"
+   },
+   {
+    "name": "Hệ điều hành",
+    "value": "Windows 11 Home"
+   }
+  ],
+  "createdAt": "2026-11-10T09:00:00"
+ },
+ {
+  "id": 9,
+  "name": "Laptop Lenovo IdeaPad Slim 5 14IMH9",
+  "categoryId": 1,
+  "brandId": 4,
+  "price": 19990000,
+  "salePrice": null,
+  "stock": 14,
+  "description": "Laptop Lenovo IdeaPad Slim 5 14IMH9 phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-lenovo-ideapad-slim-5-14imh9-1.svg",
+  "images": [
+   "images/products/laptop-lenovo-ideapad-slim-5-14imh9-1.svg",
+   "images/products/laptop-lenovo-ideapad-slim-5-14imh9-2.svg",
+   "images/products/laptop-lenovo-ideapad-slim-5-14imh9-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core Ultra 5 125H"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB LPDDR5X"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "Màn hình",
+    "value": "14 inch WUXGA OLED"
+   },
+   {
+    "name": "Pin",
+    "value": "57Wh"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "1.4 kg"
+   }
+  ],
+  "createdAt": "2026-09-25T09:00:00"
+ },
+ {
+  "id": 10,
+  "name": "Laptop MSI Thin GF63 12UC",
+  "categoryId": 1,
+  "brandId": 2,
+  "price": 17990000,
+  "salePrice": 16490000,
+  "stock": 18,
+  "description": "Laptop MSI Thin GF63 12UC phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-msi-thin-gf63-12uc-1.svg",
+  "images": [
+   "images/products/laptop-msi-thin-gf63-12uc-1.svg",
+   "images/products/laptop-msi-thin-gf63-12uc-2.svg",
+   "images/products/laptop-msi-thin-gf63-12uc-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-12450H"
+   },
+   {
+    "name": "RAM",
+    "value": "8GB DDR4"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 3050 4GB"
+   },
+   {
+    "name": "Màn hình",
+    "value": "15.6 inch FHD 144Hz"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "1.9 kg"
+   }
+  ],
+  "createdAt": "2026-08-08T09:00:00"
+ },
+ {
+  "id": 11,
+  "name": "Laptop Dell Inspiron 15 3530",
+  "categoryId": 1,
+  "brandId": 5,
+  "price": 15990000,
+  "salePrice": null,
+  "stock": 0,
+  "description": "Laptop Dell Inspiron 15 3530 phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-dell-inspiron-15-3530-1.svg",
+  "images": [
+   "images/products/laptop-dell-inspiron-15-3530-1.svg",
+   "images/products/laptop-dell-inspiron-15-3530-2.svg",
+   "images/products/laptop-dell-inspiron-15-3530-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-1335U"
+   },
+   {
+    "name": "RAM",
+    "value": "8GB DDR4"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "Màn hình",
+    "value": "15.6 inch FHD 120Hz"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "1.6 kg"
+   }
+  ],
+  "createdAt": "2026-07-28T09:00:00"
+ },
+ {
+  "id": 12,
+  "name": "Laptop HP Victus 16-r0127TX",
+  "categoryId": 1,
+  "brandId": 6,
+  "price": 23490000,
+  "salePrice": 21990000,
+  "stock": 9,
+  "description": "Laptop HP Victus 16-r0127TX phù hợp học tập, làm việc và giải trí. Máy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/laptop-hp-victus-16-r0127tx-1.svg",
+  "images": [
+   "images/products/laptop-hp-victus-16-r0127tx-1.svg",
+   "images/products/laptop-hp-victus-16-r0127tx-2.svg",
+   "images/products/laptop-hp-victus-16-r0127tx-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-13500HX"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR5"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 4050 6GB"
+   },
+   {
+    "name": "Màn hình",
+    "value": "16.1 inch FHD 144Hz"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "2.3 kg"
+   }
+  ],
+  "createdAt": "2026-10-27T09:00:00"
+ },
+ {
+  "id": 13,
+  "name": "PC HP Victus 15L TG02",
+  "categoryId": 2,
+  "brandId": 6,
+  "price": 26990000,
+  "salePrice": 24990000,
+  "stock": 4,
+  "description": "PC HP Victus 15L TG02 lắp sẵn, cắm điện là dùng, phù hợp chơi game và làm đồ hoạ. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/pc-hp-victus-15l-tg02-1.svg",
+  "images": [
+   "images/products/pc-hp-victus-15l-tg02-1.svg",
+   "images/products/pc-hp-victus-15l-tg02-2.svg",
+   "images/products/pc-hp-victus-15l-tg02-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-14400F"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR4"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "512GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 4060 8GB"
+   },
+   {
+    "name": "Nguồn",
+    "value": "500W"
+   }
+  ],
+  "createdAt": "2026-09-02T09:00:00"
+ },
+ {
+  "id": 14,
+  "name": "PC Dell OptiPlex 7010 SFF",
+  "categoryId": 2,
+  "brandId": 5,
+  "price": 15490000,
+  "salePrice": null,
+  "stock": 6,
+  "description": "PC Dell OptiPlex 7010 SFF lắp sẵn, cắm điện là dùng, phù hợp chơi game và làm đồ hoạ. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/pc-dell-optiplex-7010-sff-1.svg",
+  "images": [
+   "images/products/pc-dell-optiplex-7010-sff-1.svg",
+   "images/products/pc-dell-optiplex-7010-sff-2.svg",
+   "images/products/pc-dell-optiplex-7010-sff-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-13500"
+   },
+   {
+    "name": "RAM",
+    "value": "8GB DDR4"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "256GB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "Intel UHD 770"
+   },
+   {
+    "name": "Hệ điều hành",
+    "value": "Windows 11 Pro"
+   }
+  ],
+  "createdAt": "2026-07-10T09:00:00"
+ },
+ {
+  "id": 15,
+  "name": "PC MSI MAG Infinite S3 14NUC5",
+  "categoryId": 2,
+  "brandId": 2,
+  "price": 29990000,
+  "salePrice": null,
+  "stock": 3,
+  "description": "PC MSI MAG Infinite S3 14NUC5 lắp sẵn, cắm điện là dùng, phù hợp chơi game và làm đồ hoạ. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/pc-msi-mag-infinite-s3-14nuc5-1.svg",
+  "images": [
+   "images/products/pc-msi-mag-infinite-s3-14nuc5-1.svg",
+   "images/products/pc-msi-mag-infinite-s3-14nuc5-2.svg",
+   "images/products/pc-msi-mag-infinite-s3-14nuc5-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i5-14400F"
+   },
+   {
+    "name": "RAM",
+    "value": "16GB DDR5"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "1TB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 4060 8GB"
+   },
+   {
+    "name": "Nguồn",
+    "value": "500W 80 Plus Bronze"
+   }
+  ],
+  "createdAt": "2026-11-15T09:00:00"
+ },
+ {
+  "id": 16,
+  "name": "PC ASUS ROG Strix G16CH",
+  "categoryId": 2,
+  "brandId": 1,
+  "price": 45990000,
+  "salePrice": 42990000,
+  "stock": 2,
+  "description": "PC ASUS ROG Strix G16CH lắp sẵn, cắm điện là dùng, phù hợp chơi game và làm đồ hoạ. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/pc-asus-rog-strix-g16ch-1.svg",
+  "images": [
+   "images/products/pc-asus-rog-strix-g16ch-1.svg",
+   "images/products/pc-asus-rog-strix-g16ch-2.svg",
+   "images/products/pc-asus-rog-strix-g16ch-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "CPU",
+    "value": "Intel Core i7-14700F"
+   },
+   {
+    "name": "RAM",
+    "value": "32GB DDR5"
+   },
+   {
+    "name": "Ổ cứng",
+    "value": "1TB SSD NVMe"
+   },
+   {
+    "name": "VGA",
+    "value": "NVIDIA GeForce RTX 4070 Super 12GB"
+   },
+   {
+    "name": "Nguồn",
+    "value": "750W 80 Plus Gold"
+   }
+  ],
+  "createdAt": "2026-10-08T09:00:00"
+ },
+ {
+  "id": 17,
+  "name": "Màn hình ASUS TUF Gaming VG249Q3A 24 inch",
+  "categoryId": 3,
+  "brandId": 1,
+  "price": 3490000,
+  "salePrice": 3190000,
+  "stock": 30,
+  "description": "Màn hình ASUS TUF Gaming VG249Q3A 24 inch hiển thị sắc nét, tần số quét cao, hợp chơi game và làm việc. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/man-hinh-asus-tuf-gaming-vg249q3a-24-inch-1.svg",
+  "images": [
+   "images/products/man-hinh-asus-tuf-gaming-vg249q3a-24-inch-1.svg",
+   "images/products/man-hinh-asus-tuf-gaming-vg249q3a-24-inch-2.svg",
+   "images/products/man-hinh-asus-tuf-gaming-vg249q3a-24-inch-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kích thước",
+    "value": "23.8 inch"
+   },
+   {
+    "name": "Độ phân giải",
+    "value": "1920 x 1080"
+   },
+   {
+    "name": "Tấm nền",
+    "value": "IPS"
+   },
+   {
+    "name": "Tần số quét",
+    "value": "180Hz"
+   },
+   {
+    "name": "Thời gian phản hồi",
+    "value": "1ms"
+   }
+  ],
+  "createdAt": "2026-08-14T09:00:00"
+ },
+ {
+  "id": 18,
+  "name": "Màn hình Samsung Odyssey G5 LS27CG552 27 inch",
+  "categoryId": 3,
+  "brandId": 12,
+  "price": 6990000,
+  "salePrice": 6290000,
+  "stock": 12,
+  "description": "Màn hình Samsung Odyssey G5 LS27CG552 27 inch hiển thị sắc nét, tần số quét cao, hợp chơi game và làm việc. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/man-hinh-samsung-odyssey-g5-ls27cg552-27-inch-1.svg",
+  "images": [
+   "images/products/man-hinh-samsung-odyssey-g5-ls27cg552-27-inch-1.svg",
+   "images/products/man-hinh-samsung-odyssey-g5-ls27cg552-27-inch-2.svg",
+   "images/products/man-hinh-samsung-odyssey-g5-ls27cg552-27-inch-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kích thước",
+    "value": "27 inch cong"
+   },
+   {
+    "name": "Độ phân giải",
+    "value": "2560 x 1440"
+   },
+   {
+    "name": "Tấm nền",
+    "value": "VA"
+   },
+   {
+    "name": "Tần số quét",
+    "value": "165Hz"
+   },
+   {
+    "name": "Thời gian phản hồi",
+    "value": "1ms"
+   }
+  ],
+  "createdAt": "2026-09-18T09:00:00"
+ },
+ {
+  "id": 19,
+  "name": "Màn hình LG UltraGear 27GR75Q 27 inch",
+  "categoryId": 3,
+  "brandId": 13,
+  "price": 7990000,
+  "salePrice": null,
+  "stock": 10,
+  "description": "Màn hình LG UltraGear 27GR75Q 27 inch hiển thị sắc nét, tần số quét cao, hợp chơi game và làm việc. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/man-hinh-lg-ultragear-27gr75q-27-inch-1.svg",
+  "images": [
+   "images/products/man-hinh-lg-ultragear-27gr75q-27-inch-1.svg",
+   "images/products/man-hinh-lg-ultragear-27gr75q-27-inch-2.svg",
+   "images/products/man-hinh-lg-ultragear-27gr75q-27-inch-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kích thước",
+    "value": "27 inch"
+   },
+   {
+    "name": "Độ phân giải",
+    "value": "2560 x 1440"
+   },
+   {
+    "name": "Tấm nền",
+    "value": "IPS"
+   },
+   {
+    "name": "Tần số quét",
+    "value": "165Hz"
+   },
+   {
+    "name": "Thời gian phản hồi",
+    "value": "1ms"
+   }
+  ],
+  "createdAt": "2026-10-22T09:00:00"
+ },
+ {
+  "id": 20,
+  "name": "Màn hình Dell S2421HN 24 inch",
+  "categoryId": 3,
+  "brandId": 5,
+  "price": 2990000,
+  "salePrice": null,
+  "stock": 22,
+  "description": "Màn hình Dell S2421HN 24 inch hiển thị sắc nét, tần số quét cao, hợp chơi game và làm việc. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/man-hinh-dell-s2421hn-24-inch-1.svg",
+  "images": [
+   "images/products/man-hinh-dell-s2421hn-24-inch-1.svg",
+   "images/products/man-hinh-dell-s2421hn-24-inch-2.svg",
+   "images/products/man-hinh-dell-s2421hn-24-inch-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kích thước",
+    "value": "23.8 inch"
+   },
+   {
+    "name": "Độ phân giải",
+    "value": "1920 x 1080"
+   },
+   {
+    "name": "Tấm nền",
+    "value": "IPS"
+   },
+   {
+    "name": "Tần số quét",
+    "value": "75Hz"
+   }
+  ],
+  "createdAt": "2026-06-28T09:00:00"
+ },
+ {
+  "id": 21,
+  "name": "Màn hình MSI MAG 274QRF QD E2 27 inch",
+  "categoryId": 3,
+  "brandId": 2,
+  "price": 7490000,
+  "salePrice": 6990000,
+  "stock": 7,
+  "description": "Màn hình MSI MAG 274QRF QD E2 27 inch hiển thị sắc nét, tần số quét cao, hợp chơi game và làm việc. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/man-hinh-msi-mag-274qrf-qd-e2-27-inch-1.svg",
+  "images": [
+   "images/products/man-hinh-msi-mag-274qrf-qd-e2-27-inch-1.svg",
+   "images/products/man-hinh-msi-mag-274qrf-qd-e2-27-inch-2.svg",
+   "images/products/man-hinh-msi-mag-274qrf-qd-e2-27-inch-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kích thước",
+    "value": "27 inch"
+   },
+   {
+    "name": "Độ phân giải",
+    "value": "2560 x 1440"
+   },
+   {
+    "name": "Tấm nền",
+    "value": "Rapid IPS"
+   },
+   {
+    "name": "Tần số quét",
+    "value": "180Hz"
+   },
+   {
+    "name": "Thời gian phản hồi",
+    "value": "1ms"
+   }
+  ],
+  "createdAt": "2026-11-20T09:00:00"
+ },
+ {
+  "id": 22,
+  "name": "Màn hình Gigabyte G24F 2 24 inch",
+  "categoryId": 3,
+  "brandId": 7,
+  "price": 3290000,
+  "salePrice": 2990000,
+  "stock": 16,
+  "description": "Màn hình Gigabyte G24F 2 24 inch hiển thị sắc nét, tần số quét cao, hợp chơi game và làm việc. Bảo hành 36 tháng.",
+  "thumbnail": "images/products/man-hinh-gigabyte-g24f-2-24-inch-1.svg",
+  "images": [
+   "images/products/man-hinh-gigabyte-g24f-2-24-inch-1.svg",
+   "images/products/man-hinh-gigabyte-g24f-2-24-inch-2.svg",
+   "images/products/man-hinh-gigabyte-g24f-2-24-inch-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kích thước",
+    "value": "23.8 inch"
+   },
+   {
+    "name": "Độ phân giải",
+    "value": "1920 x 1080"
+   },
+   {
+    "name": "Tấm nền",
+    "value": "IPS"
+   },
+   {
+    "name": "Tần số quét",
+    "value": "180Hz"
+   }
+  ],
+  "createdAt": "2026-07-30T09:00:00"
+ },
+ {
+  "id": 23,
+  "name": "CPU Intel Core i5-12400F",
+  "categoryId": 4,
+  "brandId": 8,
+  "price": 2990000,
+  "salePrice": 2790000,
+  "stock": 40,
+  "description": "CPU Intel Core i5-12400F bản box chính hãng, bảo hành 36 tháng.",
+  "thumbnail": "images/products/cpu-intel-core-i5-12400f-1.svg",
+  "images": [
+   "images/products/cpu-intel-core-i5-12400f-1.svg",
+   "images/products/cpu-intel-core-i5-12400f-2.svg",
+   "images/products/cpu-intel-core-i5-12400f-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Socket",
+    "value": "LGA 1700"
+   },
+   {
+    "name": "Số nhân / luồng",
+    "value": "6 / 12"
+   },
+   {
+    "name": "Xung nhịp",
+    "value": "2.5 - 4.4 GHz"
+   },
+   {
+    "name": "Bộ nhớ đệm",
+    "value": "18MB"
+   },
+   {
+    "name": "TDP",
+    "value": "65W"
+   }
+  ],
+  "createdAt": "2026-06-12T09:00:00"
+ },
+ {
+  "id": 24,
+  "name": "CPU Intel Core i5-14400F",
+  "categoryId": 4,
+  "brandId": 8,
+  "price": 4490000,
+  "salePrice": null,
+  "stock": 25,
+  "description": "CPU Intel Core i5-14400F bản box chính hãng, bảo hành 36 tháng.",
+  "thumbnail": "images/products/cpu-intel-core-i5-14400f-1.svg",
+  "images": [
+   "images/products/cpu-intel-core-i5-14400f-1.svg",
+   "images/products/cpu-intel-core-i5-14400f-2.svg",
+   "images/products/cpu-intel-core-i5-14400f-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Socket",
+    "value": "LGA 1700"
+   },
+   {
+    "name": "Số nhân / luồng",
+    "value": "10 / 16"
+   },
+   {
+    "name": "Xung nhịp",
+    "value": "2.5 - 4.7 GHz"
+   },
+   {
+    "name": "Bộ nhớ đệm",
+    "value": "20MB"
+   },
+   {
+    "name": "TDP",
+    "value": "65W"
+   }
+  ],
+  "createdAt": "2026-08-30T09:00:00"
+ },
+ {
+  "id": 25,
+  "name": "CPU Intel Core i7-14700K",
+  "categoryId": 4,
+  "brandId": 8,
+  "price": 9990000,
+  "salePrice": 9490000,
+  "stock": 8,
+  "description": "CPU Intel Core i7-14700K bản box chính hãng, bảo hành 36 tháng.",
+  "thumbnail": "images/products/cpu-intel-core-i7-14700k-1.svg",
+  "images": [
+   "images/products/cpu-intel-core-i7-14700k-1.svg",
+   "images/products/cpu-intel-core-i7-14700k-2.svg",
+   "images/products/cpu-intel-core-i7-14700k-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Socket",
+    "value": "LGA 1700"
+   },
+   {
+    "name": "Số nhân / luồng",
+    "value": "20 / 28"
+   },
+   {
+    "name": "Xung nhịp",
+    "value": "3.4 - 5.6 GHz"
+   },
+   {
+    "name": "Bộ nhớ đệm",
+    "value": "33MB"
+   },
+   {
+    "name": "TDP",
+    "value": "125W"
+   }
+  ],
+  "createdAt": "2026-09-09T09:00:00"
+ },
+ {
+  "id": 26,
+  "name": "CPU AMD Ryzen 5 7600",
+  "categoryId": 4,
+  "brandId": 9,
+  "price": 5190000,
+  "salePrice": 4890000,
+  "stock": 20,
+  "description": "CPU AMD Ryzen 5 7600 bản box chính hãng, bảo hành 36 tháng.",
+  "thumbnail": "images/products/cpu-amd-ryzen-5-7600-1.svg",
+  "images": [
+   "images/products/cpu-amd-ryzen-5-7600-1.svg",
+   "images/products/cpu-amd-ryzen-5-7600-2.svg",
+   "images/products/cpu-amd-ryzen-5-7600-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Socket",
+    "value": "AM5"
+   },
+   {
+    "name": "Số nhân / luồng",
+    "value": "6 / 12"
+   },
+   {
+    "name": "Xung nhịp",
+    "value": "3.8 - 5.1 GHz"
+   },
+   {
+    "name": "Bộ nhớ đệm",
+    "value": "32MB"
+   },
+   {
+    "name": "TDP",
+    "value": "65W"
+   }
+  ],
+  "createdAt": "2026-10-12T09:00:00"
+ },
+ {
+  "id": 27,
+  "name": "CPU AMD Ryzen 7 7800X3D",
+  "categoryId": 4,
+  "brandId": 9,
+  "price": 10990000,
+  "salePrice": null,
+  "stock": 5,
+  "description": "CPU AMD Ryzen 7 7800X3D bản box chính hãng, bảo hành 36 tháng.",
+  "thumbnail": "images/products/cpu-amd-ryzen-7-7800x3d-1.svg",
+  "images": [
+   "images/products/cpu-amd-ryzen-7-7800x3d-1.svg",
+   "images/products/cpu-amd-ryzen-7-7800x3d-2.svg",
+   "images/products/cpu-amd-ryzen-7-7800x3d-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Socket",
+    "value": "AM5"
+   },
+   {
+    "name": "Số nhân / luồng",
+    "value": "8 / 16"
+   },
+   {
+    "name": "Xung nhịp",
+    "value": "4.2 - 5.0 GHz"
+   },
+   {
+    "name": "Bộ nhớ đệm",
+    "value": "96MB"
+   },
+   {
+    "name": "TDP",
+    "value": "120W"
+   }
+  ],
+  "createdAt": "2026-11-05T09:00:00"
+ },
+ {
+  "id": 28,
+  "name": "Card màn hình ASUS Dual GeForce RTX 4060 OC 8GB",
+  "categoryId": 5,
+  "brandId": 1,
+  "price": 8490000,
+  "salePrice": 7990000,
+  "stock": 14,
+  "description": "Card màn hình ASUS Dual GeForce RTX 4060 OC 8GB chính hãng, tản nhiệt tốt, bảo hành 36 tháng.",
+  "thumbnail": "images/products/card-man-hinh-asus-dual-geforce-rtx-4060-oc-8gb-1.svg",
+  "images": [
+   "images/products/card-man-hinh-asus-dual-geforce-rtx-4060-oc-8gb-1.svg",
+   "images/products/card-man-hinh-asus-dual-geforce-rtx-4060-oc-8gb-2.svg",
+   "images/products/card-man-hinh-asus-dual-geforce-rtx-4060-oc-8gb-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "GPU",
+    "value": "NVIDIA GeForce RTX 4060"
+   },
+   {
+    "name": "Bộ nhớ",
+    "value": "8GB GDDR6"
+   },
+   {
+    "name": "Số quạt",
+    "value": "2"
+   },
+   {
+    "name": "Nguồn đề nghị",
+    "value": "550W"
+   },
+   {
+    "name": "Cổng xuất hình",
+    "value": "3 x DisplayPort, 1 x HDMI"
+   }
+  ],
+  "createdAt": "2026-08-25T09:00:00"
+ },
+ {
+  "id": 29,
+  "name": "Card màn hình MSI GeForce RTX 4060 Ti Ventus 2X 8G",
+  "categoryId": 5,
+  "brandId": 2,
+  "price": 10990000,
+  "salePrice": null,
+  "stock": 9,
+  "description": "Card màn hình MSI GeForce RTX 4060 Ti Ventus 2X 8G chính hãng, tản nhiệt tốt, bảo hành 36 tháng.",
+  "thumbnail": "images/products/card-man-hinh-msi-geforce-rtx-4060-ti-ventus-2x-8g-1.svg",
+  "images": [
+   "images/products/card-man-hinh-msi-geforce-rtx-4060-ti-ventus-2x-8g-1.svg",
+   "images/products/card-man-hinh-msi-geforce-rtx-4060-ti-ventus-2x-8g-2.svg",
+   "images/products/card-man-hinh-msi-geforce-rtx-4060-ti-ventus-2x-8g-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "GPU",
+    "value": "NVIDIA GeForce RTX 4060 Ti"
+   },
+   {
+    "name": "Bộ nhớ",
+    "value": "8GB GDDR6"
+   },
+   {
+    "name": "Số quạt",
+    "value": "2"
+   },
+   {
+    "name": "Nguồn đề nghị",
+    "value": "550W"
+   }
+  ],
+  "createdAt": "2026-09-30T09:00:00"
+ },
+ {
+  "id": 30,
+  "name": "Card màn hình Gigabyte GeForce RTX 4070 Super Windforce OC 12G",
+  "categoryId": 5,
+  "brandId": 7,
+  "price": 16990000,
+  "salePrice": 16290000,
+  "stock": 6,
+  "description": "Card màn hình Gigabyte GeForce RTX 4070 Super Windforce OC 12G chính hãng, tản nhiệt tốt, bảo hành 36 tháng.",
+  "thumbnail": "images/products/card-man-hinh-gigabyte-geforce-rtx-4070-super-windforce-oc-12g-1.svg",
+  "images": [
+   "images/products/card-man-hinh-gigabyte-geforce-rtx-4070-super-windforce-oc-12g-1.svg",
+   "images/products/card-man-hinh-gigabyte-geforce-rtx-4070-super-windforce-oc-12g-2.svg",
+   "images/products/card-man-hinh-gigabyte-geforce-rtx-4070-super-windforce-oc-12g-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "GPU",
+    "value": "NVIDIA GeForce RTX 4070 Super"
+   },
+   {
+    "name": "Bộ nhớ",
+    "value": "12GB GDDR6X"
+   },
+   {
+    "name": "Số quạt",
+    "value": "3"
+   },
+   {
+    "name": "Nguồn đề nghị",
+    "value": "650W"
+   }
+  ],
+  "createdAt": "2026-10-30T09:00:00"
+ },
+ {
+  "id": 31,
+  "name": "Card màn hình Gigabyte Radeon RX 7600 Gaming OC 8G",
+  "categoryId": 5,
+  "brandId": 7,
+  "price": 7290000,
+  "salePrice": 6890000,
+  "stock": 11,
+  "description": "Card màn hình Gigabyte Radeon RX 7600 Gaming OC 8G chính hãng, tản nhiệt tốt, bảo hành 36 tháng.",
+  "thumbnail": "images/products/card-man-hinh-gigabyte-radeon-rx-7600-gaming-oc-8g-1.svg",
+  "images": [
+   "images/products/card-man-hinh-gigabyte-radeon-rx-7600-gaming-oc-8g-1.svg",
+   "images/products/card-man-hinh-gigabyte-radeon-rx-7600-gaming-oc-8g-2.svg",
+   "images/products/card-man-hinh-gigabyte-radeon-rx-7600-gaming-oc-8g-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "GPU",
+    "value": "AMD Radeon RX 7600"
+   },
+   {
+    "name": "Bộ nhớ",
+    "value": "8GB GDDR6"
+   },
+   {
+    "name": "Số quạt",
+    "value": "3"
+   },
+   {
+    "name": "Nguồn đề nghị",
+    "value": "550W"
+   }
+  ],
+  "createdAt": "2026-07-18T09:00:00"
+ },
+ {
+  "id": 32,
+  "name": "RAM Kingston Fury Beast 16GB DDR4 3200MHz",
+  "categoryId": 6,
+  "brandId": 10,
+  "price": 1090000,
+  "salePrice": 990000,
+  "stock": 50,
+  "description": "RAM Kingston Fury Beast 16GB DDR4 3200MHz chính hãng, tản nhiệt nhôm, bảo hành trọn đời.",
+  "thumbnail": "images/products/ram-kingston-fury-beast-16gb-ddr4-3200mhz-1.svg",
+  "images": [
+   "images/products/ram-kingston-fury-beast-16gb-ddr4-3200mhz-1.svg",
+   "images/products/ram-kingston-fury-beast-16gb-ddr4-3200mhz-2.svg",
+   "images/products/ram-kingston-fury-beast-16gb-ddr4-3200mhz-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Dung lượng",
+    "value": "16GB (1 x 16GB)"
+   },
+   {
+    "name": "Loại",
+    "value": "DDR4"
+   },
+   {
+    "name": "Bus",
+    "value": "3200MHz"
+   },
+   {
+    "name": "Độ trễ",
+    "value": "CL16"
+   }
+  ],
+  "createdAt": "2026-06-20T09:00:00"
+ },
+ {
+  "id": 33,
+  "name": "RAM Kingston Fury Beast 16GB DDR5 5600MHz",
+  "categoryId": 6,
+  "brandId": 10,
+  "price": 1690000,
+  "salePrice": null,
+  "stock": 35,
+  "description": "RAM Kingston Fury Beast 16GB DDR5 5600MHz chính hãng, tản nhiệt nhôm, bảo hành trọn đời.",
+  "thumbnail": "images/products/ram-kingston-fury-beast-16gb-ddr5-5600mhz-1.svg",
+  "images": [
+   "images/products/ram-kingston-fury-beast-16gb-ddr5-5600mhz-1.svg",
+   "images/products/ram-kingston-fury-beast-16gb-ddr5-5600mhz-2.svg",
+   "images/products/ram-kingston-fury-beast-16gb-ddr5-5600mhz-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Dung lượng",
+    "value": "16GB (1 x 16GB)"
+   },
+   {
+    "name": "Loại",
+    "value": "DDR5"
+   },
+   {
+    "name": "Bus",
+    "value": "5600MHz"
+   },
+   {
+    "name": "Độ trễ",
+    "value": "CL36"
+   }
+  ],
+  "createdAt": "2026-09-14T09:00:00"
+ },
+ {
+  "id": 34,
+  "name": "RAM Corsair Vengeance 32GB (2x16GB) DDR5 6000MHz",
+  "categoryId": 6,
+  "brandId": 11,
+  "price": 3490000,
+  "salePrice": 3290000,
+  "stock": 15,
+  "description": "RAM Corsair Vengeance 32GB (2x16GB) DDR5 6000MHz chính hãng, tản nhiệt nhôm, bảo hành trọn đời.",
+  "thumbnail": "images/products/ram-corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-1.svg",
+  "images": [
+   "images/products/ram-corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-1.svg",
+   "images/products/ram-corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-2.svg",
+   "images/products/ram-corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Dung lượng",
+    "value": "32GB (2 x 16GB)"
+   },
+   {
+    "name": "Loại",
+    "value": "DDR5"
+   },
+   {
+    "name": "Bus",
+    "value": "6000MHz"
+   },
+   {
+    "name": "Độ trễ",
+    "value": "CL36"
+   }
+  ],
+  "createdAt": "2026-11-12T09:00:00"
+ },
+ {
+  "id": 35,
+  "name": "SSD Samsung 990 EVO 1TB NVMe",
+  "categoryId": 7,
+  "brandId": 12,
+  "price": 2690000,
+  "salePrice": 2490000,
+  "stock": 30,
+  "description": "SSD Samsung 990 EVO 1TB NVMe tốc độ cao, bảo hành 5 năm.",
+  "thumbnail": "images/products/ssd-samsung-990-evo-1tb-nvme-1.svg",
+  "images": [
+   "images/products/ssd-samsung-990-evo-1tb-nvme-1.svg",
+   "images/products/ssd-samsung-990-evo-1tb-nvme-2.svg",
+   "images/products/ssd-samsung-990-evo-1tb-nvme-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Dung lượng",
+    "value": "1TB"
+   },
+   {
+    "name": "Chuẩn",
+    "value": "M.2 NVMe PCIe 4.0"
+   },
+   {
+    "name": "Đọc tuần tự",
+    "value": "5000 MB/s"
+   },
+   {
+    "name": "Ghi tuần tự",
+    "value": "4200 MB/s"
+   }
+  ],
+  "createdAt": "2026-08-05T09:00:00"
+ },
+ {
+  "id": 36,
+  "name": "SSD WD Blue SN580 1TB NVMe",
+  "categoryId": 7,
+  "brandId": 15,
+  "price": 1890000,
+  "salePrice": null,
+  "stock": 28,
+  "description": "SSD WD Blue SN580 1TB NVMe tốc độ cao, bảo hành 5 năm.",
+  "thumbnail": "images/products/ssd-wd-blue-sn580-1tb-nvme-1.svg",
+  "images": [
+   "images/products/ssd-wd-blue-sn580-1tb-nvme-1.svg",
+   "images/products/ssd-wd-blue-sn580-1tb-nvme-2.svg",
+   "images/products/ssd-wd-blue-sn580-1tb-nvme-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Dung lượng",
+    "value": "1TB"
+   },
+   {
+    "name": "Chuẩn",
+    "value": "M.2 NVMe PCIe 4.0"
+   },
+   {
+    "name": "Đọc tuần tự",
+    "value": "4150 MB/s"
+   },
+   {
+    "name": "Ghi tuần tự",
+    "value": "4150 MB/s"
+   }
+  ],
+  "createdAt": "2026-10-01T09:00:00"
+ },
+ {
+  "id": 37,
+  "name": "SSD Kingston NV3 500GB NVMe",
+  "categoryId": 7,
+  "brandId": 10,
+  "price": 1090000,
+  "salePrice": 990000,
+  "stock": 45,
+  "description": "SSD Kingston NV3 500GB NVMe tốc độ cao, bảo hành 5 năm.",
+  "thumbnail": "images/products/ssd-kingston-nv3-500gb-nvme-1.svg",
+  "images": [
+   "images/products/ssd-kingston-nv3-500gb-nvme-1.svg",
+   "images/products/ssd-kingston-nv3-500gb-nvme-2.svg",
+   "images/products/ssd-kingston-nv3-500gb-nvme-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Dung lượng",
+    "value": "500GB"
+   },
+   {
+    "name": "Chuẩn",
+    "value": "M.2 NVMe PCIe 4.0"
+   },
+   {
+    "name": "Đọc tuần tự",
+    "value": "5000 MB/s"
+   },
+   {
+    "name": "Ghi tuần tự",
+    "value": "3000 MB/s"
+   }
+  ],
+  "createdAt": "2026-07-08T09:00:00"
+ },
+ {
+  "id": 38,
+  "name": "Chuột Logitech G102 Lightsync",
+  "categoryId": 8,
+  "brandId": 14,
+  "price": 450000,
+  "salePrice": 390000,
+  "stock": 80,
+  "description": "Chuột Logitech G102 Lightsync chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/chuot-logitech-g102-lightsync-1.svg",
+  "images": [
+   "images/products/chuot-logitech-g102-lightsync-1.svg",
+   "images/products/chuot-logitech-g102-lightsync-2.svg",
+   "images/products/chuot-logitech-g102-lightsync-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kết nối",
+    "value": "Có dây USB"
+   },
+   {
+    "name": "DPI",
+    "value": "8000"
+   },
+   {
+    "name": "Số nút",
+    "value": "6"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "85 g"
+   }
+  ],
+  "createdAt": "2026-06-15T09:00:00"
+ },
+ {
+  "id": 39,
+  "name": "Chuột không dây Logitech G Pro X Superlight 2",
+  "categoryId": 8,
+  "brandId": 14,
+  "price": 3490000,
+  "salePrice": 3290000,
+  "stock": 10,
+  "description": "Chuột không dây Logitech G Pro X Superlight 2 chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/chuot-khong-day-logitech-g-pro-x-superlight-2-1.svg",
+  "images": [
+   "images/products/chuot-khong-day-logitech-g-pro-x-superlight-2-1.svg",
+   "images/products/chuot-khong-day-logitech-g-pro-x-superlight-2-2.svg",
+   "images/products/chuot-khong-day-logitech-g-pro-x-superlight-2-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kết nối",
+    "value": "Không dây Lightspeed"
+   },
+   {
+    "name": "DPI",
+    "value": "32000"
+   },
+   {
+    "name": "Số nút",
+    "value": "5"
+   },
+   {
+    "name": "Trọng lượng",
+    "value": "60 g"
+   }
+  ],
+  "createdAt": "2026-10-15T09:00:00"
+ },
+ {
+  "id": 40,
+  "name": "Bàn phím Logitech G213 Prodigy",
+  "categoryId": 8,
+  "brandId": 14,
+  "price": 1190000,
+  "salePrice": null,
+  "stock": 25,
+  "description": "Bàn phím Logitech G213 Prodigy chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/ban-phim-logitech-g213-prodigy-1.svg",
+  "images": [
+   "images/products/ban-phim-logitech-g213-prodigy-1.svg",
+   "images/products/ban-phim-logitech-g213-prodigy-2.svg",
+   "images/products/ban-phim-logitech-g213-prodigy-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kiểu bàn phím",
+    "value": "Membrane, fullsize"
+   },
+   {
+    "name": "Kết nối",
+    "value": "Có dây USB"
+   },
+   {
+    "name": "Đèn nền",
+    "value": "RGB 5 vùng"
+   }
+  ],
+  "createdAt": "2026-08-18T09:00:00"
+ },
+ {
+  "id": 41,
+  "name": "Bàn phím cơ Corsair K70 RGB Pro",
+  "categoryId": 8,
+  "brandId": 11,
+  "price": 3890000,
+  "salePrice": 3590000,
+  "stock": 7,
+  "description": "Bàn phím cơ Corsair K70 RGB Pro chính hãng, bảo hành 24 tháng.",
+  "thumbnail": "images/products/ban-phim-co-corsair-k70-rgb-pro-1.svg",
+  "images": [
+   "images/products/ban-phim-co-corsair-k70-rgb-pro-1.svg",
+   "images/products/ban-phim-co-corsair-k70-rgb-pro-2.svg",
+   "images/products/ban-phim-co-corsair-k70-rgb-pro-3.svg"
+  ],
+  "specs": [
+   {
+    "name": "Kiểu bàn phím",
+    "value": "Cơ, fullsize"
+   },
+   {
+    "name": "Switch",
+    "value": "Cherry MX Red"
+   },
+   {
+    "name": "Kết nối",
+    "value": "Có dây USB-C"
+   },
+   {
+    "name": "Đèn nền",
+    "value": "RGB từng phím"
+   }
+  ],
+  "createdAt": "2026-11-25T09:00:00"
+ }
+]

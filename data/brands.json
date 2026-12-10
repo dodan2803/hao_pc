@@ -1,0 +1,62 @@
+[
+ {
+  "id": 1,
+  "name": "ASUS"
+ },
+ {
+  "id": 2,
+  "name": "MSI"
+ },
+ {
+  "id": 3,
+  "name": "Acer"
+ },
+ {
+  "id": 4,
+  "name": "Lenovo"
+ },
+ {
+  "id": 5,
+  "name": "Dell"
+ },
+ {
+  "id": 6,
+  "name": "HP"
+ },
+ {
+  "id": 7,
+  "name": "Gigabyte"
+ },
+ {
+  "id": 8,
+  "name": "Intel"
+ },
+ {
+  "id": 9,
+  "name": "AMD"
+ },
+ {
+  "id": 10,
+  "name": "Kingston"
+ },
+ {
+  "id": 11,
+  "name": "Corsair"
+ },
+ {
+  "id": 12,
+  "name": "Samsung"
+ },
+ {
+  "id": 13,
+  "name": "LG"
+ },
+ {
+  "id": 14,
+  "name": "Logitech"
+ },
+ {
+  "id": 15,
+  "name": "Western Digital"
+ }
+]
