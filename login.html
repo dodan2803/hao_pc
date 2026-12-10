@@ -15,8 +15,33 @@
   <header id="site-header" class="site-header"></header>
 
   <!-- Đăng nhập: Người 4 phụ trách -->
-  <main class="container page" id="page-content">
-    <div class="empty-state"><h2>Đăng nhập</h2><p>Trang đang được xây dựng.</p></div>
+  <main class="container page auth-page">
+    <section class="auth-card card">
+      <h1>Đăng nhập</h1>
+      <p class="auth-sub">Chào mừng bạn quay lại HảoPC.</p>
+      <p class="auth-notice" id="login-notice" hidden>Bạn cần đăng nhập để tiếp tục.</p>
+      <!-- novalidate: tắt thông báo mặc định của trình duyệt, tự kiểm tra bằng JS -->
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input class="form-control" type="email" id="email" name="email" autocomplete="email" placeholder="ban@example.com">
+          <p class="error-text" data-error-for="email"></p>
+        </div>
+        <div class="form-group">
+          <label for="password">Mật khẩu</label>
+          <input class="form-control" type="password" id="password" name="password" autocomplete="current-password">
+          <p class="error-text" data-error-for="password"></p>
+        </div>
+        <p class="form-error" id="login-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-block">Đăng nhập</button>
+      </form>
+      <p class="auth-switch">Chưa có tài khoản? <a href="register.html" id="register-link">Đăng ký ngay</a></p>
+      <div class="demo-box">
+        <strong>Tài khoản dùng thử</strong>
+        <span>an@example.com / Khach@123</span>
+        <span>binh@example.com / Khach@123</span>
+      </div>
+    </section>
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>

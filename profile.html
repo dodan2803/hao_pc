@@ -15,8 +15,65 @@
   <header id="site-header" class="site-header"></header>
 
   <!-- Thông tin cá nhân: Người 4 phụ trách -->
-  <main class="container page" id="page-content">
-    <div class="empty-state"><h2>Thông tin cá nhân</h2><p>Trang đang được xây dựng.</p></div>
+  <main class="container page">
+    <nav class="breadcrumb" aria-label="Đường dẫn">
+      <a href="index.html">Trang chủ</a><span>Thông tin cá nhân</span>
+    </nav>
+
+    <section class="profile-summary card">
+      <div class="avatar" id="profile-avatar" aria-hidden="true"></div>
+      <div class="profile-summary-text">
+        <h1 id="profile-name"></h1>
+        <p id="profile-email"></p>
+      </div>
+      <button type="button" class="btn btn-outline" id="profile-logout">Đăng xuất</button>
+    </section>
+
+    <div class="profile-grid">
+      <section class="card">
+        <h2 class="profile-heading">Thông tin tài khoản</h2>
+        <form id="info-form" novalidate>
+          <div class="form-group">
+            <label for="info-email">Email</label>
+            <input class="form-control" type="email" id="info-email" disabled>
+            <p class="field-hint">Email dùng để đăng nhập, không đổi được.</p>
+          </div>
+          <div class="form-group">
+            <label for="fullName">Họ tên</label>
+            <input class="form-control" type="text" id="fullName" name="fullName" autocomplete="name">
+            <p class="error-text" data-error-for="fullName"></p>
+          </div>
+          <div class="form-group">
+            <label for="phone">Số điện thoại</label>
+            <input class="form-control" type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="10">
+            <p class="error-text" data-error-for="phone"></p>
+          </div>
+          <button type="submit" class="btn btn-primary">Lưu thông tin</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2 class="profile-heading">Đổi mật khẩu</h2>
+        <form id="password-form" novalidate>
+          <div class="form-group">
+            <label for="oldPassword">Mật khẩu hiện tại</label>
+            <input class="form-control" type="password" id="oldPassword" name="oldPassword" autocomplete="current-password">
+            <p class="error-text" data-error-for="oldPassword"></p>
+          </div>
+          <div class="form-group">
+            <label for="newPassword">Mật khẩu mới</label>
+            <input class="form-control" type="password" id="newPassword" name="newPassword" autocomplete="new-password" placeholder="Ít nhất 6 ký tự, có chữ và số">
+            <p class="error-text" data-error-for="newPassword"></p>
+          </div>
+          <div class="form-group">
+            <label for="confirmPassword">Nhập lại mật khẩu mới</label>
+            <input class="form-control" type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password">
+            <p class="error-text" data-error-for="confirmPassword"></p>
+          </div>
+          <button type="submit" class="btn btn-primary">Đổi mật khẩu</button>
+        </form>
+      </section>
+    </div>
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>

@@ -199,6 +199,53 @@ function redirectToLogin() {
   window.location.href = 'login.html?redirect=' + encodeURIComponent(here || 'index.html');
 }
 
+// Sau khi đăng nhập/đăng ký: quay về trang trong ?redirect=.
+// Chỉ chấp nhận tên trang nội bộ dạng "abc.html?..." để không bị chuyển sang web lạ.
+function getRedirectTarget() {
+  const target = getQueryParam('redirect') || '';
+  return /^[a-z-]+\.html(\?\S*)?$/i.test(target) ? target : 'index.html';
+}
+
+/* Kiểm tra dữ liệu nhập ở các form tài khoản.
+ * Mỗi hàm trả về câu báo lỗi, hoặc chuỗi rỗng '' nếu hợp lệ. */
+function validateFullName(value) {
+  const name = value.trim();
+  if (!name) return 'Vui lòng nhập họ tên.';
+  if (name.length < 2 || name.length > 50) return 'Họ tên dài từ 2 đến 50 ký tự.';
+  return '';
+}
+
+function validateEmail(value) {
+  const email = value.trim();
+  if (!email) return 'Vui lòng nhập email.';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return 'Email không đúng định dạng.';
+  return '';
+}
+
+// Số điện thoại Việt Nam: 10 chữ số, bắt đầu bằng 0
+function validatePhone(value) {
+  const phone = value.trim();
+  if (!phone) return 'Vui lòng nhập số điện thoại.';
+  if (!/^0\d{9}$/.test(phone)) return 'Số điện thoại gồm 10 chữ số, bắt đầu bằng 0.';
+  return '';
+}
+
+// Mật khẩu: ít nhất 6 ký tự, có cả chữ và số
+function validatePassword(value) {
+  if (!value) return 'Vui lòng nhập mật khẩu.';
+  if (value.length < 6) return 'Mật khẩu có ít nhất 6 ký tự.';
+  if (!/[A-Za-z]/.test(value) || !/\d/.test(value)) return 'Mật khẩu phải có cả chữ và số.';
+  return '';
+}
+
+// Hiện / xoá lỗi dưới một ô nhập: <p class="error-text" data-error-for="tên ô">
+function setFieldError(form, name, message) {
+  const input = form.elements[name];
+  const box = form.querySelector(`[data-error-for="${name}"]`);
+  if (input) input.classList.toggle('is-invalid', Boolean(message));
+  if (box) box.textContent = message || '';
+}
+
 /* ---------------------------------------------------------------------
  * 6. GIỎ HÀNG – dữ liệu dùng chung (header, chi tiết sản phẩm, trang giỏ)
  * Mỗi người dùng một giỏ riêng: khoá "haopc_cart_<id>".

@@ -15,8 +15,40 @@
   <header id="site-header" class="site-header"></header>
 
   <!-- Đăng ký: Người 4 phụ trách -->
-  <main class="container page" id="page-content">
-    <div class="empty-state"><h2>Đăng ký</h2><p>Trang đang được xây dựng.</p></div>
+  <main class="container page auth-page">
+    <section class="auth-card card">
+      <h1>Đăng ký tài khoản</h1>
+      <p class="auth-sub">Tạo tài khoản để thêm sản phẩm vào giỏ hàng.</p>
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label for="fullName">Họ tên</label>
+          <input class="form-control" type="text" id="fullName" name="fullName" autocomplete="name" placeholder="Nguyễn Văn A">
+          <p class="error-text" data-error-for="fullName"></p>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input class="form-control" type="email" id="email" name="email" autocomplete="email" placeholder="ban@example.com">
+          <p class="error-text" data-error-for="email"></p>
+        </div>
+        <div class="form-group">
+          <label for="phone">Số điện thoại</label>
+          <input class="form-control" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="0901234567" inputmode="numeric" maxlength="10">
+          <p class="error-text" data-error-for="phone"></p>
+        </div>
+        <div class="form-group">
+          <label for="password">Mật khẩu</label>
+          <input class="form-control" type="password" id="password" name="password" autocomplete="new-password" placeholder="Ít nhất 6 ký tự, có chữ và số">
+          <p class="error-text" data-error-for="password"></p>
+        </div>
+        <div class="form-group">
+          <label for="confirmPassword">Nhập lại mật khẩu</label>
+          <input class="form-control" type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password">
+          <p class="error-text" data-error-for="confirmPassword"></p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Đăng ký</button>
+      </form>
+      <p class="auth-switch">Đã có tài khoản? <a href="login.html" id="login-link">Đăng nhập</a></p>
+    </section>
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>

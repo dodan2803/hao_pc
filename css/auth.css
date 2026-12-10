@@ -1,1 +1,78 @@
-/* auth.css – CSS riêng: Người 4 – đăng nhập, đăng ký, thông tin cá nhân */
+/* =====================================================================
+ * auth.css – ĐĂNG NHẬP, ĐĂNG KÝ, THÔNG TIN CÁ NHÂN (Người 4)
+ * ===================================================================== */
+
+/* ---------- Khung form đăng nhập / đăng ký ở giữa trang ---------- */
+.auth-page { display: flex; justify-content: center; }
+.auth-card { width: 100%; max-width: 440px; padding: 28px; }
+.auth-card h1 { font-size: 26px; margin-bottom: 4px; }
+.auth-sub { color: var(--color-muted); margin: 0 0 20px; }
+
+.auth-notice {
+  background: #f4effe;
+  border-left: 4px solid var(--color-primary);
+  padding: 10px 12px;
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--color-primary-dark);
+}
+
+.form-error { color: var(--color-danger); font-weight: 600; font-size: 14px; margin: 0 0 12px; }
+.form-error:empty { display: none; }
+.field-hint { color: var(--color-muted); font-size: 13px; margin: 4px 0 0; }
+.form-control:disabled { background: var(--color-bg); color: var(--color-muted); }
+
+.auth-switch { text-align: center; margin: 18px 0 0; font-size: 14px; }
+.auth-switch a { color: var(--color-primary); font-weight: 600; }
+
+.demo-box {
+  margin-top: 18px;
+  padding: 12px;
+  border: 1px dashed var(--color-border);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+.demo-box strong { color: var(--color-text); }
+
+/* ---------- Trang thông tin cá nhân ---------- */
+.profile-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.avatar {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile-summary-text { flex: 1; min-width: 0; }
+.profile-summary-text h1 { font-size: 22px; margin: 0 0 2px; }
+.profile-summary-text p { margin: 0; color: var(--color-muted); overflow-wrap: anywhere; }
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.profile-heading { font-size: 19px; margin-bottom: 16px; }
+
+@media (max-width: 768px) {
+  .auth-card { padding: 20px; }
+  .profile-grid { grid-template-columns: 1fr; }
+  .profile-summary { flex-wrap: wrap; }
+  .profile-summary .btn { width: 100%; }
+}
