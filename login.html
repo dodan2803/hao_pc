@@ -7,20 +7,16 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/auth.css">
-  <!-- common.js luôn nạp trước file JS riêng của trang -->
   <script src="js/common.js" defer></script>
   <script src="js/login.js" defer></script>
 </head>
 <body>
   <header id="site-header" class="site-header"></header>
-
-  <!-- Đăng nhập: Người 4 phụ trách -->
   <main class="container page auth-page">
     <section class="auth-card card">
       <h1>Đăng nhập</h1>
       <p class="auth-sub">Chào mừng bạn quay lại HảoPC.</p>
       <p class="auth-notice" id="login-notice" hidden>Bạn cần đăng nhập để tiếp tục.</p>
-      <!-- novalidate: tắt thông báo mặc định của trình duyệt, tự kiểm tra bằng JS -->
       <form id="login-form" novalidate>
         <div class="form-group">
           <label for="email">Email</label>
@@ -38,7 +34,6 @@
       <p class="auth-switch">Chưa có tài khoản? <a href="register.html" id="register-link">Đăng ký ngay</a></p>
     </section>
   </main>
-
   <footer id="site-footer" class="site-footer"></footer>
 </body>
 </html>

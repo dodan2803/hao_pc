@@ -1,18 +1,13 @@
-/* =====================================================================
- * cart.css – TRANG GIỎ HÀNG (Người 5)
- * ===================================================================== */
-
 .cart-title { font-size: 26px; }
 .cart-title span { font-size: 16px; font-weight: 400; color: var(--color-muted); }
 
 .cart-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 340px;  /* danh sách | tổng tiền */
+  grid-template-columns: minmax(0, 1fr) 340px;
   gap: 20px;
   align-items: start;
 }
 
-/* ---------- Danh sách ---------- */
 .cart-items { padding: 0; }
 .cart-items-head {
   display: flex;
@@ -27,7 +22,6 @@
 
 .cart-list { list-style: none; margin: 0; padding: 0; }
 
-/* Mỗi dòng: ảnh | tên + giá | số lượng | thành tiền | nút xoá */
 .cart-line {
   display: grid;
   grid-template-columns: 84px minmax(0, 1fr) auto 130px 40px;
@@ -51,7 +45,6 @@
 .line-soldout { color: var(--color-danger); font-weight: 700; font-size: 14px; }
 .line-total { font-weight: 700; text-align: right; color: var(--color-text); }
 
-/* Ô số lượng (giống trang chi tiết, viết lại vì là file CSS riêng) */
 .qty-box {
   display: inline-flex;
   border: 1px solid var(--color-border);
@@ -79,7 +72,6 @@
 }
 .line-remove:hover { background: #fde8ee; color: var(--color-danger); }
 
-/* ---------- Khung tổng tiền ---------- */
 .cart-summary { position: sticky; top: 140px; }
 .cart-summary h2 { font-size: 19px; }
 .summary-row { display: flex; justify-content: space-between; padding: 8px 0; font-size: 15px; }
@@ -97,7 +89,6 @@
 .summary-note { font-size: 13px; color: var(--color-danger); margin: 0 0 12px; }
 .cart-empty svg { margin: 0 auto 8px; }
 
-/* ---------- Responsive ---------- */
 @media (max-width: 992px) {
   .cart-layout { grid-template-columns: 1fr; }
   .cart-summary { position: static; }
@@ -105,9 +96,6 @@
 
 @media (max-width: 600px) {
   .cart-title { font-size: 21px; }
-  /* Dòng giỏ trên điện thoại:
-     [ảnh] [tên, giá        ] [xoá]
-     [ảnh] [số lượng][thành tiền]    */
   .cart-line {
     grid-template-columns: 72px minmax(0, 1fr) auto;
     grid-template-areas:

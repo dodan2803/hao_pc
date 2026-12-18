@@ -1,8 +1,3 @@
-/* =====================================================================
- * home.css – TRANG CHỦ (Người 3)
- * ===================================================================== */
-
-/* Lưới banner: banner lớn bên trái, 2 banner phụ xếp dọc bên phải */
 .banner-grid {
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -38,7 +33,7 @@
 }
 
 .banner-main {
-  grid-row: 1 / 3;               /* banner lớn chiếm 2 hàng */
+  grid-row: 1 / 3;
   padding: 32px;
   min-height: 300px;
   background: linear-gradient(135deg, #1e0f3c 0%, #5d1fd0 60%, #ff2e63 130%);

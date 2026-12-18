@@ -7,21 +7,16 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/products.css">
-  <!-- common.js luôn nạp trước file JS riêng của trang -->
   <script src="js/common.js" defer></script>
   <script src="js/products.js" defer></script>
 </head>
 <body>
   <header id="site-header" class="site-header"></header>
-
-  <!-- Danh sách sản phẩm: Người 2 phụ trách -->
   <main class="container page">
     <nav class="breadcrumb" aria-label="Đường dẫn">
       <a href="index.html">Trang chủ</a><span id="breadcrumb-current">Sản phẩm</span>
     </nav>
-
     <div class="products-layout">
-      <!-- Cột lọc: máy tính hiện bên trái, điện thoại trượt ra khi bấm "Bộ lọc" -->
       <aside class="filter-panel" id="filter-panel" aria-label="Bộ lọc sản phẩm">
         <div class="filter-head">
           <h2>Bộ lọc</h2>
@@ -38,7 +33,6 @@
         <button type="button" class="btn btn-outline btn-block" id="clear-filters">Xoá bộ lọc</button>
       </aside>
       <div class="filter-backdrop" id="filter-backdrop" hidden></div>
-
       <section class="products-main">
         <div class="products-toolbar">
           <div>
@@ -47,7 +41,6 @@
           </div>
           <button type="button" class="btn btn-outline filter-open" id="filter-open">Bộ lọc</button>
         </div>
-        <div class="active-filters" id="active-filters"></div>
         <div class="product-grid" id="product-list">
           <div class="loading">Đang tải sản phẩm...</div>
         </div>
@@ -55,7 +48,6 @@
       </section>
     </div>
   </main>
-
   <footer id="site-footer" class="site-footer"></footer>
 </body>
 </html>

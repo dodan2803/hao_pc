@@ -1,34 +1,23 @@
-# HảoPC – Web bán máy tính, linh kiện (web tĩnh)
+# HảoPC
 
-Bài tập lớn môn Công nghệ Web. Chỉ dùng HTML, CSS, JavaScript thuần: không framework, không server, không cơ sở dữ liệu.
+Web bán máy tính, linh kiện - bài tập lớn môn Công nghệ Web. Làm bằng HTML, CSS, JS thuần, không dùng framework hay server.
 
-## Chạy thử
+## Cách chạy
 
-1. Mở thư mục `shop-static` bằng VS Code.
-2. Cài extension **Live Server**, bấm chuột phải vào `index.html` → **Open with Live Server**.
+Mở thư mục bằng VS Code, cài extension Live Server rồi chuột phải `index.html` -> Open with Live Server.
 
-Không mở file bằng cách bấm đúp (đường dẫn `file://`), vì trình duyệt chặn `fetch` đọc file JSON.
+Lưu ý: không mở bằng cách bấm đúp file vì trình duyệt sẽ chặn fetch file json.
 
-## Tài khoản dùng thử
+## Tài khoản test
 
-| Email | Mật khẩu |
-|---|---|
-| an@example.com | Khach@123 |
-| binh@example.com | Khach@123 |
+- an@example.com / Khach@123
+- binh@example.com / Khach@123
 
-Tài khoản, người đang đăng nhập và giỏ hàng nằm trong `localStorage` của trình duyệt. Muốn làm lại từ đầu: DevTools → Application → Local Storage → xoá các khoá bắt đầu bằng `haopc_`.
+Tài khoản và giỏ hàng lưu trong localStorage. Muốn reset thì vào DevTools -> Application -> Local Storage, xoá các key `users`, `currentUser`, `cart_...`.
 
-## Cấu trúc
+## Thư mục
 
-```
-index.html        Trang chủ
-products.html     Danh sách sản phẩm (lọc, tìm, phân trang)
-product.html      Chi tiết sản phẩm
-cart.html         Giỏ hàng
-login.html, register.html, profile.html   Tài khoản
-css/style.css     CSS chung        css/<trang>.css   CSS riêng
-js/common.js      JS dùng chung    js/<trang>.js     JS riêng
-data/             categories.json, brands.json, products.json
-images/           favicon, ảnh sản phẩm
-fonts/            font logo Baloo 2 (chạy được khi không có mạng)
-```
+- `*.html`: các trang (trang chủ, danh sách, chi tiết, giỏ hàng, đăng nhập, đăng ký, cá nhân)
+- `css/style.css`, `js/common.js`: phần dùng chung, mỗi trang có thêm file css/js riêng cùng tên
+- `data/`: dữ liệu sản phẩm, danh mục, hãng (json)
+- `images/`, `fonts/`: ảnh sản phẩm, font logo

@@ -1,88 +1,28 @@
-/* =====================================================================
- * profile.js – THÔNG TIN CÁ NHÂN (Người 4)
- * Chỉ vào được khi đã đăng nhập.
- *   - Sửa họ tên, số điện thoại
- *   - Đổi mật khẩu: phải nhập đúng mật khẩu hiện tại
- * ===================================================================== */
-
-// Sửa tài khoản đang đăng nhập trong mảng users rồi lưu lại
-function updateCurrentUser(changes) {
+function updateCurrentUser(fullName, phone, password) {
   const current = getCurrentUser();
-  const users = getUsers().map(u => (u.id === current.id ? { ...u, ...changes } : u));
+  const users = getUsers();
+  for (let i = 0; i < users.length; i++) {
+    if (users[i].id === current.id) {
+      if (fullName) users[i].fullName = fullName;
+      if (phone) users[i].phone = phone;
+      if (password) users[i].password = password;
+    }
+  }
   saveUsers(users);
-}
-
-// Chữ cái đầu của tên cuối: "Nguyễn Văn An" -> "A"
-function getInitial(fullName) {
-  const words = fullName.trim().split(/\s+/);
-  return words[words.length - 1].charAt(0).toUpperCase();
 }
 
 function renderSummary() {
   const user = getCurrentUser();
-  document.getElementById('profile-avatar').textContent = getInitial(user.fullName);
-  document.getElementById('profile-name').textContent = user.fullName; // textContent: an toàn, không cần escape
+  const words = user.fullName.trim().split(' ');
+  document.getElementById('profile-avatar').textContent = words[words.length - 1][0].toUpperCase();
+  document.getElementById('profile-name').textContent = user.fullName;
   document.getElementById('profile-email').textContent = user.email + ' · ' + user.phone;
 }
 
-function fillInfoForm(form) {
+document.addEventListener('DOMContentLoaded', function () {
   const user = getCurrentUser();
-  document.getElementById('info-email').value = user.email;
-  form.elements.fullName.value = user.fullName;
-  form.elements.phone.value = user.phone;
-}
-
-/* ---------- Sửa họ tên, số điện thoại ---------- */
-function handleInfoSubmit(e) {
-  e.preventDefault();
-  const form = e.target;
-  const fullNameError = validateFullName(form.elements.fullName.value);
-  const phoneError = validatePhone(form.elements.phone.value);
-  setFieldError(form, 'fullName', fullNameError);
-  setFieldError(form, 'phone', phoneError);
-  if (fullNameError || phoneError) return;
-
-  updateCurrentUser({
-    fullName: form.elements.fullName.value.trim(),
-    phone: form.elements.phone.value.trim()
-  });
-  renderSummary();
-  renderHeader(); // tên trên header đổi theo (hàm ở common.js)
-  showToast('Đã lưu thông tin.');
-}
-
-/* ---------- Đổi mật khẩu ---------- */
-function handlePasswordSubmit(e) {
-  e.preventDefault();
-  const form = e.target;
-  const user = getCurrentUser();
-  const oldPassword = form.elements.oldPassword.value;
-  const newPassword = form.elements.newPassword.value;
-  const confirmPassword = form.elements.confirmPassword.value;
-
-  const errors = { oldPassword: '', newPassword: validatePassword(newPassword), confirmPassword: '' };
-
-  // So sánh chuỗi băm của mật khẩu vừa nhập với chuỗi băm đang lưu
-  if (!oldPassword) errors.oldPassword = 'Vui lòng nhập mật khẩu hiện tại.';
-  else if (sha256(oldPassword) !== user.passwordHash) errors.oldPassword = 'Mật khẩu hiện tại không đúng.';
-
-  if (!errors.newPassword && newPassword === oldPassword) errors.newPassword = 'Mật khẩu mới phải khác mật khẩu hiện tại.';
-
-  if (!confirmPassword) errors.confirmPassword = 'Vui lòng nhập lại mật khẩu mới.';
-  else if (confirmPassword !== newPassword) errors.confirmPassword = 'Mật khẩu nhập lại không khớp.';
-
-  Object.keys(errors).forEach(name => setFieldError(form, name, errors[name]));
-  if (Object.values(errors).some(Boolean)) return;
-
-  updateCurrentUser({ passwordHash: sha256(newPassword) });
-  form.reset();
-  showToast('Đã đổi mật khẩu.');
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-  // Chưa đăng nhập: sang login, đăng nhập xong quay lại trang này
-  if (!getCurrentUser()) {
-    redirectToLogin();
+  if (!user) {
+    goToLogin();
     return;
   }
 
@@ -90,12 +30,52 @@ document.addEventListener('DOMContentLoaded', () => {
   const passwordForm = document.getElementById('password-form');
 
   renderSummary();
-  fillInfoForm(infoForm);
+  document.getElementById('info-email').value = user.email;
+  infoForm.fullName.value = user.fullName;
+  infoForm.phone.value = user.phone;
 
-  infoForm.addEventListener('submit', handleInfoSubmit);
-  passwordForm.addEventListener('submit', handlePasswordSubmit);
-  [infoForm, passwordForm].forEach(form =>
-    form.addEventListener('input', e => setFieldError(form, e.target.name, '')));
+  infoForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const fullName = infoForm.fullName.value.trim();
+    const phone = infoForm.phone.value.trim();
+    const nameError = checkFullName(fullName);
+    const phoneError = checkPhone(phone);
+    showError(infoForm, 'fullName', nameError);
+    showError(infoForm, 'phone', phoneError);
+    if (nameError || phoneError) return;
 
-  document.getElementById('profile-logout').addEventListener('click', logout);
+    updateCurrentUser(fullName, phone, null);
+    renderSummary();
+    renderHeader();
+    showToast('Đã lưu thông tin.');
+  });
+
+  passwordForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const oldPassword = passwordForm.oldPassword.value;
+    const newPassword = passwordForm.newPassword.value;
+    const confirmPassword = passwordForm.confirmPassword.value;
+
+    let oldError = '';
+    if (oldPassword === '') oldError = 'Vui lòng nhập mật khẩu hiện tại.';
+    else if (oldPassword !== getCurrentUser().password) oldError = 'Mật khẩu hiện tại không đúng.';
+
+    let newError = checkPassword(newPassword);
+    if (newError === '' && newPassword === oldPassword) newError = 'Mật khẩu mới phải khác mật khẩu cũ.';
+
+    let confirmError = '';
+    if (confirmPassword === '') confirmError = 'Vui lòng nhập lại mật khẩu mới.';
+    else if (confirmPassword !== newPassword) confirmError = 'Mật khẩu nhập lại không khớp.';
+
+    showError(passwordForm, 'oldPassword', oldError);
+    showError(passwordForm, 'newPassword', newError);
+    showError(passwordForm, 'confirmPassword', confirmError);
+    if (oldError || newError || confirmError) return;
+
+    updateCurrentUser(null, null, newPassword);
+    passwordForm.reset();
+    showToast('Đã đổi mật khẩu.');
+  });
+
+  document.getElementById('profile-logout').onclick = logout;
 });

@@ -1,13 +1,3 @@
-/* =====================================================================
- * style.css – CSS CHUNG cho mọi trang HảoPC
- * 1. Biến màu, font      5. Nút, ô nhập
- * 2. Nền tảng            6. Thẻ sản phẩm, lưới sản phẩm
- * 3. Header, danh mục    7. Tiện ích: tiêu đề khối, trạng thái trống, thông báo
- * 4. Footer              8. Responsive (điện thoại, máy tính bảng)
- * ===================================================================== */
-
-/* ---------- 1. BIẾN MÀU, FONT ---------- */
-/* Font logo Baloo 2 lưu sẵn trong /fonts: chạy được cả khi không có mạng */
 @font-face {
   font-family: 'Baloo 2';
   font-weight: 800;
@@ -31,13 +21,12 @@
 }
 
 :root {
-  /* Bảng màu "tím gaming – hồng" */
-  --color-dark: #1e0f3c;        /* header, footer, chữ đậm */
-  --color-primary: #7b2ff7;     /* nút chính, viền logo */
+  --color-dark: #1e0f3c;
+  --color-primary: #7b2ff7;
   --color-primary-dark: #5d1fd0;
-  --color-accent: #ff2e63;      /* giá giảm, nhãn %, số giỏ hàng */
-  --color-bg: #f2f0f8;          /* nền trang */
-  --color-surface: #ffffff;     /* nền thẻ, khung */
+  --color-accent: #ff2e63;
+  --color-bg: #f2f0f8;
+  --color-surface: #ffffff;
   --color-text: #221a33;
   --color-muted: #6e6787;
   --color-border: #e3def0;
@@ -51,7 +40,6 @@
   --container: 1200px;
 }
 
-/* ---------- 2. NỀN TẢNG ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -61,7 +49,7 @@ body {
   line-height: 1.5;
   color: var(--color-text);
   background: var(--color-bg);
-  display: flex;               /* footer luôn nằm dưới cùng */
+  display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
@@ -82,12 +70,10 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 
 .page { padding-top: 20px; padding-bottom: 40px; }
 
-/* Đường dẫn "Trang chủ / Laptop / ..." */
 .breadcrumb { font-size: 14px; color: var(--color-muted); margin-bottom: 16px; }
 .breadcrumb a { color: var(--color-primary); }
 .breadcrumb span::before { content: '/'; margin: 0 6px; color: var(--color-muted); }
 
-/* Logo chữ: font Baloo 2, chữ trắng viền tím, "PC" màu hồng */
 .logo {
   font-family: var(--font-logo);
   font-weight: 800;
@@ -95,18 +81,17 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
   line-height: 1;
   color: #fff;
   -webkit-text-stroke: 2px var(--color-primary);
-  paint-order: stroke fill;     /* vẽ viền trước, chữ đè lên => viền không ăn vào chữ */
+  paint-order: stroke fill;
   white-space: nowrap;
   letter-spacing: 0.5px;
 }
 .logo span { color: var(--color-accent); }
 .logo:hover { color: #fff; }
 
-/* ---------- 3. HEADER, THANH DANH MỤC ---------- */
 .site-header {
   background: var(--color-dark);
   color: #fff;
-  position: sticky;            /* cuộn trang header vẫn ở trên cùng */
+  position: sticky;
   top: 0;
   z-index: 50;
 }
@@ -119,7 +104,7 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 }
 
 .menu-toggle {
-  display: none;               /* chỉ hiện trên điện thoại */
+  display: none;
   background: none;
   border: 0;
   color: #fff;
@@ -204,7 +189,7 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 .category-list {
   display: flex;
   gap: 4px;
-  overflow-x: auto;            /* nhiều danh mục thì cuộn ngang */
+  overflow-x: auto;
   scrollbar-width: none;
 }
 .category-list a {
@@ -217,7 +202,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 .category-list a:hover { color: #fff; }
 .category-list a.active { color: #fff; border-bottom-color: var(--color-accent); }
 
-/* ---------- 4. FOOTER ---------- */
 .site-footer {
   background: var(--color-dark);
   color: #cfc6e6;
@@ -243,7 +227,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
   text-align: center;
 }
 
-/* ---------- 5. NÚT, Ô NHẬP ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -280,7 +263,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 .form-control.is-invalid { border-color: var(--color-danger); }
 .error-text { color: var(--color-danger); font-size: 13px; margin-top: 4px; min-height: 18px; }
 
-/* Khung trắng bo góc dùng ở nhiều trang */
 .card {
   background: var(--color-surface);
   border-radius: var(--radius);
@@ -288,7 +270,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
   padding: 20px;
 }
 
-/* ---------- 6. THẺ SẢN PHẨM, LƯỚI SẢN PHẨM ---------- */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -331,7 +312,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
   font-size: 14px;
   font-weight: 600;
   margin: 0;
-  /* tên dài chỉ hiện 2 dòng, còn lại "..." */
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -342,7 +322,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 .price-old { color: var(--color-muted); text-decoration: line-through; font-size: 13px; }
 .price-new { color: var(--color-accent); font-weight: 700; font-size: 17px; }
 
-/* ---------- 7. TIỆN ÍCH ---------- */
 .section { margin-bottom: 32px; }
 .section-head {
   display: flex;
@@ -391,16 +370,15 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
 .toast-error { background: var(--color-danger); }
 @keyframes toast-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
-/* ---------- 8. RESPONSIVE ---------- */
 @media (max-width: 992px) {
   .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
-  .header-link-text { display: none; }   /* chỉ còn biểu tượng */
+  .header-link-text { display: none; }
 }
 
 @media (max-width: 768px) {
   .header-main {
-    flex-wrap: wrap;            /* ô tìm kiếm xuống dòng thứ hai */
+    flex-wrap: wrap;
     gap: 10px 14px;
     padding-top: 10px;
     padding-bottom: 10px;
