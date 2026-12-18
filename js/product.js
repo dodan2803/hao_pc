@@ -45,7 +45,7 @@ function renderProduct(category, brand, related) {
     <span>${product.name}</span>`;
 
   let thumbs = '';
-  for (let i = 0; i < product.images.length; i++) {
+  for (let i = 0; i < product.images.length && product.images.length > 1; i++) {
     let active = '';
     if (i === 0) active = 'active';
     thumbs += `
