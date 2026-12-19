@@ -263,14 +263,14 @@ function renderFooter() {
       <div>
         <h3>Liên hệ</h3>
         <ul>
-          <li>Hotline: 1900 0000</li>
-          <li>Email: hotro@haopc.vn</li>
-          <li>Địa chỉ: 123 Đường Công Nghệ, Hà Nội</li>
+          <li>Hotline: 1900 100biet</li>
+          <li>Email: haohao@st.thanglong.edu.vn</li>
+          <li>Địa chỉ: 123 Linh Lang, Hà Nội</li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="container">© 2026 HảoPC - Bài tập lớn môn Công nghệ Web.</div>
+      <div class="container">© 2026 HảoPC.</div>
     </div>`;
 }
 
